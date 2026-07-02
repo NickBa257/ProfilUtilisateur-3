@@ -1,0 +1,19 @@
+<!-- Enfant UserProfile -->
+<div class="child-component">
+  <h3>Profil de l'utilisateur</h3>
+  <p><strong>Id :</strong> {{ recuId }}</p>
+  <p><strong>Nom :</strong> {{ recuNom }}</p>
+  <p><strong>Email :</strong> jean@example.com</p>
+  <p><strong>Rôle :</strong> Développeur</p>
+</div>
+
+<!-- Journal des hooks -->
+<div class="lifecycle-log">
+  <h4>📝 Journal des cycles de vie</h4>
+  <ul>
+    <li>ngOnChanges déclenché ({{ onChanges }} fois)</li>
+    <li>ngOnInit déclenché ({{ onInit }} fois)</li>
+    <li>ngDoCheck déclenché ({{ onDocheck }} fois)</li>
+    <li>ngOnDestroy déclenché ({{ onDestroy }} fois)</li>
+  </ul>
+</div>

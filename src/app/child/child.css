@@ -1,0 +1,44 @@
+.child-component {
+  background: #f1f5f9;
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  border-left: 4px solid #6366f1;
+}
+
+.child-component h3 {
+  margin-top: 0;
+  color: #0f172a;
+}
+.child-component p {
+  margin: 0.5rem 0;
+  color: #334155;
+}
+
+.lifecycle-log {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.lifecycle-log h4 {
+  margin-top: 0;
+  color: #0f172a;
+}
+.lifecycle-log ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.lifecycle-log li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 0.95rem;
+  color: #475569;
+}
+
+.lifecycle-log li:last-child {
+  border-bottom: none;
+}

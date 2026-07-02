@@ -1,0 +1,12 @@
+
+  <!-- Parent -->
+  <div class="parent-controls">
+    <label>ID utilisateur :</label>
+    <input [(ngModel)]="valeurId" type="number" />
+    <label>Son nom :</label>
+    <input [(ngModel)]="valeurNom" type="text" />
+    <button (click)="passerValeur()">Passer valeur</button>
+  </div>
+
+   <app-child [recuId]="userId", [recuNom]="userNom"> </app-child>
+ 
